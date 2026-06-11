@@ -1,0 +1,487 @@
+/* ================================= */
+/* RESET */
+/* ================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --vermelho:#ff1744;
+    --vermelho-escuro:#8b0000;
+    --vinho:#4a0000;
+    --preto:#120000;
+    --branco:#ffffff;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    color:white;
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        -45deg,
+        #120000,
+        #4a0000,
+        #8b0000,
+        #d50000
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientMove 15s ease infinite;
+}
+
+/* ================================= */
+/* GRADIENTE ANIMADO */
+/* ================================= */
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* ================================= */
+/* CORAÇÕES FLUTUANTES */
+/* ================================= */
+
+.hearts-container{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    z-index:-1;
+}
+
+/* ================================= */
+/* HERO */
+/* ================================= */
+
+#hero{
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.hero-content{
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    padding:50px;
+
+    border-radius:30px;
+
+    max-width:900px;
+}
+
+.title{
+
+    font-size:5rem;
+
+    font-family:'Great Vibes',cursive;
+
+    margin-bottom:20px;
+
+    text-shadow:0 0 30px rgba(255,255,255,0.4);
+}
+
+.subtitle{
+
+    font-size:1.3rem;
+
+    margin-bottom:20px;
+
+    opacity:.9;
+}
+
+.hero-text{
+
+    font-size:1.2rem;
+
+    margin-bottom:40px;
+}
+
+.btn-love{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:var(--vermelho);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    transition:.4s;
+}
+
+.btn-love:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(255,23,68,.6);
+}
+
+/* ================================= */
+/* SEÇÕES */
+/* ================================= */
+
+section{
+
+    padding:100px 10%;
+}
+
+h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:2.5rem;
+}
+
+/* ================================= */
+/* CONTADOR */
+/* ================================= */
+
+#tempoJuntos{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    max-width:600px;
+
+    margin:auto;
+
+    padding:30px;
+
+    border-radius:20px;
+}
+
+/* ================================= */
+/* CARTA */
+/* ================================= */
+
+.carta-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    line-height:2;
+}
+
+.carta-box p{
+
+    font-size:1.1rem;
+}
+
+/* ================================= */
+/* TIMELINE */
+/* ================================= */
+
+.timeline-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+}
+
+.timeline-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.4s;
+}
+
+.timeline-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(255,255,255,.2);
+}
+
+.timeline-card h3{
+
+    margin-bottom:15px;
+}
+
+/* ================================= */
+/* GALERIA */
+/* ================================= */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+}
+
+.gallery img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.gallery img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 25px rgba(255,255,255,.3);
+}
+
+/* ================================= */
+/* MODAL */
+/* ================================= */
+
+#modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:9999;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.9);
+
+    justify-content:center;
+    align-items:center;
+}
+
+#modalImg{
+
+    max-width:90%;
+    max-height:90%;
+
+    border-radius:20px;
+}
+
+#fechar{
+
+    position:absolute;
+
+    top:30px;
+    right:40px;
+
+    font-size:50px;
+
+    cursor:pointer;
+}
+
+/* ================================= */
+/* MÚSICA */
+/* ================================= */
+
+.music-container{
+
+    max-width:800px;
+
+    margin:auto;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+
+    border-radius:20px;
+}
+
+.music-container h3{
+
+    margin-bottom:10px;
+}
+
+.music-message{
+
+    margin-top:20px;
+
+    font-style:italic;
+}
+
+/* ================================= */
+/* MENSAGENS */
+/* ================================= */
+
+.mensagens-container{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+}
+
+.mensagem{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+.mensagem:hover{
+
+    transform:translateY(-5px);
+}
+
+/* ================================= */
+/* FINAL */
+/* ================================= */
+
+#final{
+
+    min-height:70vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.final-content{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:50px;
+
+    border-radius:30px;
+}
+
+.final-content h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.final-content p{
+
+    margin-bottom:15px;
+}
+
+/* ================================= */
+/* RESPONSIVO */
+/* ================================= */
+
+@media(max-width:768px){
+
+    .title{
+
+        font-size:3rem;
+    }
+
+    .hero-content{
+
+        padding:30px;
+    }
+
+    h2{
+
+        font-size:2rem;
+    }
+
+    .gallery img{
+
+        height:250px;
+    }
+
+    #tempoJuntos{
+
+        font-size:1.3rem;
+    }
+
+}
